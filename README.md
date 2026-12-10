@@ -1,6 +1,6 @@
 <!-- BANNER DO TOPO: Salve sua imagem dentro da pasta 'assets' no repositório com o nome 'capa.png' -->
 <div align="center">
-  <img src="./assets/capa.png" alt="Leidiane Amaral - Programe e Transforme Ideias em Realidade" width="70%" height="50%" style="border-radius: 10px;" />
+  <img src="./assets/capa.png" alt="Leidiane Amaral - Programe e Transforme Ideias em Realidade" width="45%" style="border-radius: 10px;" />
 </div>
 
 <br/>
@@ -28,7 +28,7 @@ Profissional em transição para a área de **Tecnologia, Desenvolvimento Web e 
 
 ### 🛠️ Tecnologias & Ferramentas
 
-**Linguagens & Web**
+**Linguagens & Web (Cursando)**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
