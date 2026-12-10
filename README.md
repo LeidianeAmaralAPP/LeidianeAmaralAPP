@@ -19,7 +19,7 @@
 
 ### 🚀 Sobre Mim
 
-Profissional em transição para a área de **Tecnologia, Desenvolvimento Web e Inteligência Artificial**, unindo experiência consolidada em **segurança patrimonial, Tecnico de segurança do trabalho** ao desenvolvimento prático de aplicações web (PWAs), Micro-SaaS e soluções com Inteligência Artificial.
+Profissional em transição para a área de **Tecnologia, Desenvolvimento Web e Inteligência Artificial**, unindo experiência consolidada em **segurança patrimonial, Tecnico de segurança do trabalho e atendimento ao cliente a mais de 15 anos** ao desenvolvimento prático de aplicações web (PWAs), Micro-SaaS e soluções com Inteligência Artificial.
 
 - 🔭 **Projetos ativos:** Desenvolvimento e gestão da **Calculadora de Precificação LuAmaral** e do **Cardápio Digital Interativo** (*LuAmaral / Bolos & Doces*).
 - 🌱 **Em formação:** Estudos diários em programação, engenharia de prompt, agentes de IA e computação em nuvem.
@@ -70,34 +70,64 @@ Profissional em transição para a área de **Tecnologia, Desenvolvimento Web e 
 
 ---
 
-### 🏆 Formações & Certificações em Tecnologia e IA
+### 🎓 Formação Acadêmica
 
-#### 🤖 Inteligência Artificial, Agentes & Cloud
+* **Análise e Desenvolvimento de Sistemas** — Gran Faculdade *(Cursando primeiro semestre)*
 
-- **Introduction to Generative AI** — *AWS Training and Certification*
-- **Fundamentals of Generative AI (Português)** — *AWS Training and Certification*
-- **Do Assistente ao Time de Agentes** — *DIO Certification Program*
-- **DXC - IA do Zero ao Primeiro Agente** — *DIO Certification Program*
-- **Formação Inteligência Artificial** — *DIO Certification Program*
-- **Formação Fundamentos de Inteligência Artificial** — *DIO Certification Program*
-- **AI Builder com Lovable** — *DIO Certification Program*
-- **Domine a IA com Gemini** — *Santander Open Academy*
-- **Copilot: Fundamentos de IA da Microsoft** — *Santander Open Academy*
-- **Claude Code in Action** — *Anthropic Education*
-- **Introdução à IA Moderna** — *Cisco Networking Academy*
-- **Cloud Digital Leader (Em andamento)** — *Google Skills*
+---
 
-#### 💻 Desenvolvimento, Dados & Negócios Digitais
+### 🏆 Certificações e Formações Complementares
 
-- **Formação GitHub Certification** — *DIO Certification Program*
-- **Formação HTML Web Developer** — *DIO Certification Program*
-- **Formação Lógica de Programação** — *DIO Certification Program*
-- **Formação Análise de Dados com Excel e IA** — *DIO Certification Program*
-- **Bootcamp Santander - Excel com IA e Claude** — *Santander / DIO*
-- **Marketing Digital** — *Santander Open Academy*
-- **Profissional Digital** — *Santander Open Academy*
-- **A Segurança da Informação e a LGPD** — *SENAI*
-- **Microsoft Excel 2016 - Intermediário** — *Curso Profissionalizante*
+#### 💻 Desenvolvimento Web, Lógica e Versionamento
+* **Formação GitHub Certification** – DIO CERTIFICATION
+* **Formação HTML Web Developer** – DIO CERTIFICATION PROGRAM
+* **Formação Lógica de Programação** – DIO CERTIFICATION PROGRAM
+* **AI Builder com Lovable** – DIO CERTIFICATION PROGRAM
+
+#### 🤖 Inteligência Artificial, Agentes e Cloud
+* **Do Assistente ao Time de Agentes** – DIO CERTIFICATION PROGRAM
+* **DXC - IA do Zero ao Primeiro Agente** – DIO CERTIFICATION PROGRAM
+* **Introduction to Generative AI** – AWS
+* **Fundamentals of Generative AI (Português)** – AWS
+* **Formação Inteligência Artificial** – DIO CERTIFICATION PROGRAM
+* **Formação Fundamentos de Inteligência Artificial** – DIO CERTIFICATION PROGRAM
+* **Domine a IA com Gemini** – Santander Open Academy
+* **Copilot: Fundamentos de IA da Microsoft** – Santander Open Academy
+
+#### 📊 Análise de Dados e IA Aplicada
+* **Formação Análise de Dados com Excel e IA** – DIO CERTIFICATION PROGRAM
+* **Bootcamp Santander - Excel com IA e Claude** – Santander/Dio
+* **Inteligência Artificial aplicada ao agro** – Senar
+* **Dados e sensores no campo: a base da IA**
+
+#### 🌐 Trabalho Remoto, Gestão e Comunicação
+* **Ferramentas de Gestão no Teletrabalho (PDP)** – (Enap)
+* **Noções Básicas do Trabalho Remoto** – (Enap)
+* **Liderança e Gestão De Equipes** – (Enap)
+* **Liderança** – Santander Open Academy
+* **Comunicação Assertiva: Oratória, Retórica e Técnicas de Apresentação** – (Enap)
+* **Marketing Digital** – Santander Open Academy
+* **Atendimento ao Público** – Bradesco
+* **Auxiliar de Escritório** – (TecPop Minas)
+
+---
+
+### 💼 Formações Técnicas e Áreas de Atuação
+
+* **Técnico em segurança do trabalho**
+* **Técnico de enfermagem**
+* **Segurança Patrimonial**
+* **Extensão em escolta armada**
+
+---
+
+  ### 🎓 Qualificações Técnicas Complementares
+
+- **Técnico em Segurança do Trabalho**
+- **Técnico de Identificação de Riscos** — *SENAI*
+- **Saúde e Segurança no Trabalho** — *SENAI*
+- **Extensão em Escolta Armada**
+- **Atendimento ao Público**
 
 ---
 
@@ -112,12 +142,3 @@ Profissional em transição para a área de **Tecnologia, Desenvolvimento Web e 
 
 ---
 
-### 🎓 Qualificações Técnicas Complementares
-
-- **Técnico em Segurança do Trabalho**
-- **Técnico de Identificação de Riscos** — *SENAI*
-- **Saúde e Segurança no Trabalho** — *SENAI*
-- **Extensão em Escolta Armada**
-- **Atendimento ao Público**
-
----
