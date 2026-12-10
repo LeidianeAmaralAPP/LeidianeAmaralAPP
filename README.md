@@ -1,6 +1,6 @@
 <!-- BANNER DO TOPO: Salve sua imagem dentro da pasta 'assets' no repositório com o nome 'capa.png' -->
 <div align="center">
-  <img src="./assets/capa.png" alt="Leidiane Amaral - Programe e Transforme Ideias em Realidade" width="45%" style="border-radius: 10px;" />
+  <img src="./assets/capa.png" alt="Leidiane Amaral - Programe e Transforme Ideias em Realidade" width="70%" height="50%" style="border-radius: 10px;" />
 </div>
 
 <br/>
