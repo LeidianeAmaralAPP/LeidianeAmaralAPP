@@ -58,15 +58,6 @@ Profissional em transição para a área de **Tecnologia, Desenvolvimento Web e 
 ![Stripe](https://img.shields.io/badge/Stripe-626CD9?style=flat-square&logo=stripe&logoColor=white)
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
 
----
-
-### 💻 Projetos Desenvolvidos
-
-| Projeto | Descrição | Tecnologias Utilizadas |
-| :--- | :--- | :--- |
-| **Calculadora de Precificação LuAmaral** | Aplicação web (PWA) voltada para confeiteiros calcularem custos fracionados de ingredientes, embalagens, percentuais de custos fixos (gás/energia) e margem de lucro, com planos de assinatura. | `PWA` `Supabase` `Vercel` `GitHub` `Stripe` `Kiwify` |
-| **Cardápio Digital Interativo (LuAmaral / Bolos & Doces)** | Aplicação web para exibição de produtos de confeitaria com navegação por categorias, personalização de pesos e recheios, carrinho de compras e envio de pedidos via WhatsApp. | `HTML` `CSS` `JavaScript` `Vercel` |
-| **Projetos Práticos com Agentes de IA** | Desenvolvimento de estudos e projetos práticos utilizando agentes de IA, engenharia de prompt e automação de tarefas. | `Python` `Google ADK` `Gemini` `py-trello` |
 
 ---
 
@@ -142,3 +133,12 @@ Profissional em transição para a área de **Tecnologia, Desenvolvimento Web e 
 
 ---
 
+### 💻 Projetos Desenvolvidos
+
+| Projeto | Descrição | Tecnologias Utilizadas |
+| :--- | :--- | :--- |
+| **Calculadora de Precificação LuAmaral** | Aplicação web (PWA) voltada para confeiteiros calcularem custos fracionados de ingredientes, embalagens, percentuais de custos fixos (gás/energia) e margem de lucro, com planos de assinatura. | `PWA` `Supabase` `Vercel` `GitHub` `Stripe` `Kiwify` |
+| **Cardápio Digital Interativo (LuAmaral / Bolos & Doces)** | Aplicação web para exibição de produtos de confeitaria com navegação por categorias, personalização de pesos e recheios, carrinho de compras e envio de pedidos via WhatsApp. | `HTML` `CSS` `JavaScript` `Vercel` |
+| **Projetos Práticos com Agentes de IA** | Desenvolvimento de estudos e projetos práticos utilizando agentes de IA, engenharia de prompt e automação de tarefas. | `Python` `Google ADK` `Gemini` `py-trello` |
+
+---
