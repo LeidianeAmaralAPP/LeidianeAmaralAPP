@@ -1,4 +1,4 @@
-﻿<!-- BANNER DO TOPO: Salve sua imagem dentro da pasta 'assets' no repositÃ³rio com o nome 'capa.png' -->
+<!-- BANNER DO TOPO: Salve sua imagem dentro da pasta 'assets' no repositório com o nome 'capa.png' -->
 <div align="center">
   <img src="./assets/capa.png" alt="Leidiane Amaral - Programe e Transforme Ideias em Realidade" width="70%" height="50%" style="border-radius: 10px;" />
 </div>
@@ -8,7 +8,7 @@
 <h1 align="center">Leidiane Amaral</h1>
 
 <p align="center">
-  <strong>Desenvolvimento Web & Micro-SaaS | InteligÃªncia Artificial & Agentes | Cursando"Analise e Desenvolvimento de sistema" (Primeiro Semestre)</strong>
+  <strong>Desenvolvimento Web & Micro-SaaS | Inteligência Artificial & Agentes | Cursando"Analise e Desenvolvimento de sistema" (Primeiro Semestre)</strong>
 </p>
 
 <p align="center">
@@ -17,16 +17,16 @@
 
 ---
 
-### ðŸš€ Sobre Mim
+### 🚀 Sobre Mim
 
-Profissional em transiÃ§Ã£o para a Ã¡rea de **Tecnologia, Desenvolvimento Web e InteligÃªncia Artificial**, unindo experiÃªncia consolidada em **seguranÃ§a patrimonial, Tecnico de seguranÃ§a do trabalho** ao desenvolvimento prÃ¡tico de aplicaÃ§Ãµes web (PWAs), Micro-SaaS e soluÃ§Ãµes com InteligÃªncia Artificial.
+Profissional em transição para a área de **Tecnologia, Desenvolvimento Web e Inteligência Artificial**, unindo experiência consolidada em **segurança patrimonial, Tecnico de segurança do trabalho** ao desenvolvimento prático de aplicações web (PWAs), Micro-SaaS e soluções com Inteligência Artificial.
 
-- ðŸ”­ **Projetos ativos:** Desenvolvimento e gestÃ£o da **Calculadora de PrecificaÃ§Ã£o LuAmaral** e do **CardÃ¡pio Digital Interativo** (*LuAmaral / Bolos & Doces*).
-- ðŸŒ± **Em formaÃ§Ã£o:** Estudos diÃ¡rios em programaÃ§Ã£o, engenharia de prompt, agentes de IA e computaÃ§Ã£o em nuvem.
+- 🔭 **Projetos ativos:** Desenvolvimento e gestão da **Calculadora de Precificação LuAmaral** e do **Cardápio Digital Interativo** (*LuAmaral / Bolos & Doces*).
+- 🌱 **Em formação:** Estudos diários em programação, engenharia de prompt, agentes de IA e computação em nuvem.
 
 ---
 
-### ðŸ› ï¸ Tecnologias & Ferramentas
+### 🛠️ Tecnologias & Ferramentas
 
 **Linguagens & Web**
 
@@ -36,7 +36,7 @@ Profissional em transiÃ§Ã£o para a Ã¡rea de **Tecnologia, Desenvolvimento 
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 
-**InteligÃªncia Artificial & Plataformas**
+**Inteligência Artificial & Plataformas**
 
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini_&_ADK-8E75B2?style=flat-square&logo=google&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_&_Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
@@ -57,65 +57,64 @@ Profissional em transiÃ§Ã£o para a Ã¡rea de **Tecnologia, Desenvolvimento 
 
 ---
 
-### ðŸ’» Projetos Desenvolvidos
+### 💻 Projetos Desenvolvidos
 
-| Projeto | DescriÃ§Ã£o | Tecnologias Utilizadas |
+| Projeto | Descrição | Tecnologias Utilizadas |
 | :--- | :--- | :--- |
-| **Calculadora de PrecificaÃ§Ã£o LuAmaral** | AplicaÃ§Ã£o web (PWA) voltada para confeiteiros calcularem custos fracionados de ingredientes, embalagens, percentuais de custos fixos (gÃ¡s/energia) e margem de lucro, com planos de assinatura. | `PWA` `Supabase` `Vercel` `GitHub` `Stripe` `Kiwify` |
-| **CardÃ¡pio Digital Interativo (LuAmaral / Bolos & Doces)** | AplicaÃ§Ã£o web para exibiÃ§Ã£o de produtos de confeitaria com navegaÃ§Ã£o por categorias, personalizaÃ§Ã£o de pesos e recheios, carrinho de compras e envio de pedidos via WhatsApp. | `HTML` `CSS` `JavaScript` `Vercel` |
-| **Projetos PrÃ¡ticos com Agentes de IA** | Desenvolvimento de estudos e projetos prÃ¡ticos utilizando agentes de IA, engenharia de prompt e automaÃ§Ã£o de tarefas. | `Python` `Google ADK` `Gemini` `py-trello` |
+| **Calculadora de Precificação LuAmaral** | Aplicação web (PWA) voltada para confeiteiros calcularem custos fracionados de ingredientes, embalagens, percentuais de custos fixos (gás/energia) e margem de lucro, com planos de assinatura. | `PWA` `Supabase` `Vercel` `GitHub` `Stripe` `Kiwify` |
+| **Cardápio Digital Interativo (LuAmaral / Bolos & Doces)** | Aplicação web para exibição de produtos de confeitaria com navegação por categorias, personalização de pesos e recheios, carrinho de compras e envio de pedidos via WhatsApp. | `HTML` `CSS` `JavaScript` `Vercel` |
+| **Projetos Práticos com Agentes de IA** | Desenvolvimento de estudos e projetos práticos utilizando agentes de IA, engenharia de prompt e automação de tarefas. | `Python` `Google ADK` `Gemini` `py-trello` |
 
 ---
 
-### ðŸ† FormaÃ§Ãµes & CertificaÃ§Ãµes em Tecnologia e IA
+### 🏆 Formações & Certificações em Tecnologia e IA
 
-#### ðŸ¤– InteligÃªncia Artificial, Agentes & Cloud
+#### 🤖 Inteligência Artificial, Agentes & Cloud
 
-- **Introduction to Generative AI** â€” *AWS Training and Certification*
-- **Fundamentals of Generative AI (PortuguÃªs)** â€” *AWS Training and Certification*
-- **Do Assistente ao Time de Agentes** â€” *DIO Certification Program*
-- **DXC - IA do Zero ao Primeiro Agente** â€” *DIO Certification Program*
-- **FormaÃ§Ã£o InteligÃªncia Artificial** â€” *DIO Certification Program*
-- **FormaÃ§Ã£o Fundamentos de InteligÃªncia Artificial** â€” *DIO Certification Program*
-- **AI Builder com Lovable** â€” *DIO Certification Program*
-- **Domine a IA com Gemini** â€” *Santander Open Academy*
-- **Copilot: Fundamentos de IA da Microsoft** â€” *Santander Open Academy*
-- **Claude Code in Action** â€” *Anthropic Education*
-- **IntroduÃ§Ã£o Ã  IA Moderna** â€” *Cisco Networking Academy*
-- **Cloud Digital Leader (Em andamento)** â€” *Google Skills*
+- **Introduction to Generative AI** — *AWS Training and Certification*
+- **Fundamentals of Generative AI (Português)** — *AWS Training and Certification*
+- **Do Assistente ao Time de Agentes** — *DIO Certification Program*
+- **DXC - IA do Zero ao Primeiro Agente** — *DIO Certification Program*
+- **Formação Inteligência Artificial** — *DIO Certification Program*
+- **Formação Fundamentos de Inteligência Artificial** — *DIO Certification Program*
+- **AI Builder com Lovable** — *DIO Certification Program*
+- **Domine a IA com Gemini** — *Santander Open Academy*
+- **Copilot: Fundamentos de IA da Microsoft** — *Santander Open Academy*
+- **Claude Code in Action** — *Anthropic Education*
+- **Introdução à IA Moderna** — *Cisco Networking Academy*
+- **Cloud Digital Leader (Em andamento)** — *Google Skills*
 
-#### ðŸ’» Desenvolvimento, Dados & NegÃ³cios Digitais
+#### 💻 Desenvolvimento, Dados & Negócios Digitais
 
-- **FormaÃ§Ã£o GitHub Certification** â€” *DIO Certification Program*
-- **FormaÃ§Ã£o HTML Web Developer** â€” *DIO Certification Program*
-- **FormaÃ§Ã£o LÃ³gica de ProgramaÃ§Ã£o** â€” *DIO Certification Program*
-- **FormaÃ§Ã£o AnÃ¡lise de Dados com Excel e IA** â€” *DIO Certification Program*
-- **Bootcamp Santander - Excel com IA e Claude** â€” *Santander / DIO*
-- **Marketing Digital** â€” *Santander Open Academy*
-- **Profissional Digital** â€” *Santander Open Academy*
-- **A SeguranÃ§a da InformaÃ§Ã£o e a LGPD** â€” *SENAI*
-- **Microsoft Excel 2016 - IntermediÃ¡rio** â€” *Curso Profissionalizante*
+- **Formação GitHub Certification** — *DIO Certification Program*
+- **Formação HTML Web Developer** — *DIO Certification Program*
+- **Formação Lógica de Programação** — *DIO Certification Program*
+- **Formação Análise de Dados com Excel e IA** — *DIO Certification Program*
+- **Bootcamp Santander - Excel com IA e Claude** — *Santander / DIO*
+- **Marketing Digital** — *Santander Open Academy*
+- **Profissional Digital** — *Santander Open Academy*
+- **A Segurança da Informação e a LGPD** — *SENAI*
+- **Microsoft Excel 2016 - Intermediário** — *Curso Profissionalizante*
 
 ---
 
-### ðŸ’¼ ExperiÃªncia Profissional
+### 💼 Experiência Profissional
 
 - **Empreendedora & Desenvolvedora Web | LAmaral / LuAmaral** *(Atual)*
-  - CriaÃ§Ã£o e publicaÃ§Ã£o de aplicaÃ§Ãµes web (PWAs), gestÃ£o do domÃ­nio `lamaral.app.br` e operaÃ§Ã£o da marca artesanal *LuAmaral / Bolos & Doces*.
-- **Vigilante / Guarda de SeguranÃ§a Patrimonial | Vale S.A. (CarajÃ¡s)** *(2014 â€“ Atual)*
-  - AtuaÃ§Ã£o em seguranÃ§a patrimonial e prevenÃ§Ã£o de riscos.
-- **TÃ©cnica de Enfermagem** *(2011 â€“ 2013)*
-  - AtuaÃ§Ã£o tÃ©cnica na Ã¡rea da saÃºde.
+  - Criação e publicação de aplicações web (PWAs), gestão do domínio `lamaral.app.br` e operação da marca artesanal *LuAmaral / Bolos & Doces*.
+- **Vigilante / Guarda de Segurança Patrimonial | Vale S.A. (Carajás)** *(2014 – Atual)*
+  - Atuação em segurança patrimonial e prevenção de riscos.
+- **Técnica de Enfermagem** *(2011 – 2013)*
+  - Atuação técnica na área da saúde.
 
 ---
 
-### ðŸŽ“ QualificaÃ§Ãµes TÃ©cnicas Complementares
+### 🎓 Qualificações Técnicas Complementares
 
-- **TÃ©cnico em SeguranÃ§a do Trabalho**
-- **TÃ©cnico de IdentificaÃ§Ã£o de Riscos** â€” *SENAI*
-- **SaÃºde e SeguranÃ§a no Trabalho** â€” *SENAI*
-- **ExtensÃ£o em Escolta Armada**
-- **Atendimento ao PÃºblico**
+- **Técnico em Segurança do Trabalho**
+- **Técnico de Identificação de Riscos** — *SENAI*
+- **Saúde e Segurança no Trabalho** — *SENAI*
+- **Extensão em Escolta Armada**
+- **Atendimento ao Público**
 
 ---
-
