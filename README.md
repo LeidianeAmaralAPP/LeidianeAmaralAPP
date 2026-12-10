@@ -127,9 +127,9 @@ Profissional em transição para a área de **Tecnologia, Desenvolvimento Web e 
 - **Empreendedora & Desenvolvedora Web | LAmaral / LuAmaral** *(Atual)*
   - Criação e publicação de aplicações web (PWAs), gestão do domínio `lamaral.app.br` e operação da marca artesanal *LuAmaral / Bolos & Doces*.
 - **Vigilante / Guarda de Segurança Patrimonial | Vale S.A. (Carajás)** *(2014 – Atual)*
-  - Atuação em segurança patrimonial e prevenção de riscos.
+  - Atuação em segurança patrimonial, atendimento ao cliente e prevenção de riscos.
 - **Técnica de Enfermagem** *(2011 – 2013)*
-  - Atuação técnica na área da saúde.
+  - Atuação técnica na área da saúde e pronto socorro.
 
 ---
 
