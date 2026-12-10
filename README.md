@@ -28,7 +28,7 @@ Profissional em transição para a área de **Tecnologia, Desenvolvimento Web e 
 
 ### 🛠️ Tecnologias & Ferramentas
 
-**Linguagens & Web (Cursando)**
+**Linguagens & Web**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 
